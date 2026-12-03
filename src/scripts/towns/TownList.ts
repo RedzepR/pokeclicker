@@ -10369,12 +10369,12 @@ const Tsumugi = new NPC('Tsumugi', [
 
 const MirelandsMiner = new NPC('Diamond Clan Miner', [
     'Found a Peat Block underground once. I nearly put it back until I saw how keen Ursaring was to get its paws on it.',
-    'Try using one on Ursaring at night or dawn.',
+    'It barely looked at the block by daylight. Before sunrise, though, I could hardly keep the two apart.',
 ], { image: 'assets/images/npcs/Worker (male).png' });
 
 const CoastlandsFisher = new NPC('Coastlands Fisher', [
-    'Watch for the white stripe on Basculin in Tranquility Cove. Those are the ones that grow into Basculegion at level 45.',
-    'I still haven\'t figured out how to fit one in a fishing net.',
+    'I caught a little Basculin with a white stripe out at Tranquility Cove. By the time we\'d been through a few rough fights together, it was a Basculegion.',
+    'It would take a bigger net to land it now.',
 ], { image: 'assets/images/npcs/Fisherman.png' });
 
 const CelesticaExplorer = new NPC('Ruins Explorer', [
@@ -10388,9 +10388,48 @@ const Senki = new NPC('Senki', [
 ], { image: 'assets/images/npcs/Hiker.png' });
 
 const SnowfieldsScout = new NPC('Icelands Scout', [
-    'Take a Razor Claw to a Hisuian Sneasel during the day or at dusk and you\'ll get Sneasler.',
-    'After dark, I\'d put the claw away and make sure I could still feel my fingers.',
+    'My Hisuian Sneasel took quite a shine to a Razor Claw I found. I handed it over just as the sun was setting and went home with a Sneasler.',
+    'I\'d tried the same thing the night before. It just went back to sleep.',
 ], { image: 'assets/images/npcs/Worker (ice).png' });
+
+const FieldlandsScout = new NPC('Survey Corps Scout', [
+    'I kept drawing leaves in my notes at Sandgem Flats. Then one of the leaves turned around. It was a Wormadam!',
+    'A trip through Floaro Gardens opens the way to the flats. Look for Wormadam among the trees.',
+], { image: 'assets/images/npcs/Pokémon Ranger (female).png' });
+
+const HeightsCampGuard = new NPC('Camp Guard', [
+    'Heading to Heartwood on Galaxy Hall business? You can clear Oreburrow Tunnel or move through Tidewater Dam or Obsidian Falls. I take the dam whenever I can. I like being able to see the sky.',
+], { image: 'assets/images/npcs/Ace Trainer (male).png' });
+
+const BogboundBerryPicker = new NPC('Berry Picker', [
+    'I went looking for cherries in the trees around Gapejaw Bog and came back with a Cherubi.',
+    'It grew into a Cherrim, but I didn\'t see it open its petals until the sun was so fierce I had to sit in the shade.',
+], { image: 'assets/images/npcs/Lass.png' });
+
+const DiamondGardener = new NPC('Diamond Clan Gardener', [
+    'My Petilil found a Sun Stone right here in Hisui. Next thing I knew, she\'d grown into a Lilligant and danced over the garden fence.',
+    'A merchant from overseas insists his Lilligant looks nothing like mine. I wonder what would happen if he brought a Petilil here and tried it.',
+], { image: 'assets/images/npcs/Worker (female).png' });
+
+const BeachsideFisher = new NPC('Beachside Fisher', [
+    'I used to let my Hisuian Qwilfish carry a Strong Scroll when we went out to train. These days it\'s an Overqwil, and I give it a little more room in the boat.',
+    'Funny thing about Seaside Hollow. I only found my way in once I had Overqwil with me.',
+], { image: 'assets/images/npcs/Fisherman.png' });
+
+const HighlandsSurveyor = new NPC('Highlands Surveyor', [
+    'I used to call off training whenever the fog rolled in. My Hisuian Sliggoo always seemed disappointed when we went back to camp.',
+    'One day we stayed out in it, and I came back with a Goodra. Now I pack for rain and hope the weather turns.',
+], { image: 'assets/images/npcs/Worker (male).png' });
+
+const IcepeakGuide = new NPC('Icepeak Guide', [
+    'I brought my Bergmite all the way from Kalos. We trained out in the Hisui mountain air, and when it grew into an Avalugg, it had stone beneath the ice just like the ones here.',
+    'Must be something in the air. It certainly wasn\'t anything I fed it.',
+], { image: 'assets/images/npcs/Worker (ice).png' });
+
+const PearlSettlementWatcher = new NPC('Pearl Clan Watcher', [
+    'If you spot a pale Zorua on Glacier Terrace, give yourself a moment before you go after it. The first one I saw made me jump out of my boots.',
+    'Then I saw what a grown one looked like. I\'ve started tying my boots a little tighter.',
+], { image: 'assets/images/npcs/Pokémon Ranger (male).png' });
 
 const NobleKleavorGift = new GiftNPC('Warden Lian', [
     'After fighting you so many times, it looks like Lord Kleavor has taken an interest in you.',
@@ -10461,7 +10500,7 @@ TownList['Fieldlands Camp'] = new Town(
     [TemporaryBattleList['Warden Mai']],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 7)],
-        npcs: [Akari1, Mai1],
+        npcs: [Akari1, Mai1, FieldlandsScout],
     }
 );
 TownList['Heights Camp'] = new Town(
@@ -10471,7 +10510,7 @@ TownList['Heights Camp'] = new Town(
     [TemporaryBattleList['Alpha Kricketune']],
     {
         requirements: [new RouteKillRequirement(10, GameConstants.Region.hisui, 5)],
-        npcs: [AdamanMai1, Mai3, Volo4, Volo5],
+        npcs: [AdamanMai1, Mai3, Volo4, Volo5, HeightsCampGuard],
     }
 );
 TownList['Grandtree Arena'] = new Town(
@@ -10501,6 +10540,7 @@ TownList['Bogbound Camp'] = new Town(
     [],
     {
         requirements: [new RouteKillRequirement(10, GameConstants.Region.hisui, 14)],
+        npcs: [BogboundBerryPicker],
     }
 );
 TownList['Sludge Mound'] = new Town(
@@ -10520,6 +10560,7 @@ TownList['Diamond Settlement'] = new Town(
     [],
     {
         requirements: [new RouteKillRequirement(10, GameConstants.Region.hisui, 13)],
+        npcs: [DiamondGardener],
     }
 );
 TownList['Brava Arena'] = new Town(
@@ -10539,7 +10580,7 @@ TownList['Beachside Camp'] = new Town(
     [TemporaryBattleList['Irida 2']],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 38)],
-        npcs: [ArceusLaventonShaymin],
+        npcs: [ArceusLaventonShaymin, BeachsideFisher],
     }
 );
 TownList['Coastlands Camp'] = new Town(
@@ -10579,7 +10620,7 @@ TownList['Highlands Camp'] = new Town(
     [],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 53)],
-        npcs: [Laventon4],
+        npcs: [Laventon4, HighlandsSurveyor],
     }
 );
 TownList['Mountain Camp'] = new Town(
@@ -10629,6 +10670,7 @@ TownList['Icepeak Camp'] = new Town(
     [],
     {
         requirements: [new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Avalugg\'s Legacy'))],
+        npcs: [IcepeakGuide],
     }
 );
 TownList['Pearl Settlement'] = new Town(
@@ -10638,7 +10680,7 @@ TownList['Pearl Settlement'] = new Town(
     [],
     {
         requirements: [new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Avalugg\'s Legacy'))],
-        npcs: [ArceusIrida],
+        npcs: [ArceusIrida, PearlSettlementWatcher],
     }
 );
 TownList['Icepeak Arena'] = new Town(
