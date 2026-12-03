@@ -6693,7 +6693,7 @@ TemporaryBattleList['Akari 1'] = new TemporaryBattle(
 TemporaryBattleList['Warden Mai'] = new TemporaryBattle(
     'Warden Mai',
     [new GymPokemon('Munchlax', 2549365887, 10)],
-    'You really aren\'t one of the usual Galaxy buffoons if you could defeat my partner... Well fought, Munchlax.',
+    'Well fought, Munchlax! You and your Pokémon acted as one, like the hero in our old stories. We of the Diamond Clan honor almighty Sinnoh, who steers time and blessed the ancestors of the Pokémon we wardens look after. Now an Alpha Kricketune is causing trouble at Heights Camp. I trust you to take care of it.',
     [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 15)],
     undefined,
     {
@@ -6704,7 +6704,7 @@ TemporaryBattleList['Alpha Kricketune'] = new TemporaryBattle(
     'Alpha Kricketune',
     [new GymPokemon('Kricketune', 3296158943, 12)],
     'You defeated Kricketune!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 17)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 16)],
     undefined,
     {
         isTrainerBattle: false,
@@ -6716,7 +6716,7 @@ TemporaryBattleList['Warden Lian'] = new TemporaryBattle(
     'Warden Lian',
     [new GymPokemon('Goomy', 2873745891, 15)],
     'H-how can this be...',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 19)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 18)],
     undefined,
     {
         imageName: 'Lian',
@@ -6726,7 +6726,7 @@ TemporaryBattleList['Irida 1'] = new TemporaryBattle(
     'Irida 1',
     [new GymPokemon('Glaceon', 3535571614, 17)],
     'I see now... Poké Balls are simply your tool of choice, not products of disregard for Pokémon. You still understand the Pokémon and trust them as partners. I feel better putting my trust in you now, I think.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 21)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 20)],
     undefined,
     {
         displayName: 'Clan Leader Irida',
@@ -6737,7 +6737,7 @@ TemporaryBattleList['Akari 2'] = new TemporaryBattle(
     'Akari 2',
     [new GymPokemon('Pikachu', 3184234111, 9)],
     'Oops! I keep finding myself caught up in observing the way the Pokémon use their moves...',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 26)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 25)],
     undefined,
     {
         displayName: 'The Survey Corps\' Akari',
@@ -6750,8 +6750,8 @@ TemporaryBattleList['Volo 2'] = new TemporaryBattle(
         new GymPokemon('Togepi', 1630454705, 22),
         new GymPokemon('Gible', 1596067964, 22),
     ],
-    'Oh, my! You\'re quite adept at instructing your Pokémon in battle! My goodness, that was fun!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 28)],
+    'That settles it! The Miss Fortune sisters stole a fragment of the wall engravings from these ruins, and they took some of my wares, too. I saw the remains of a campfire near Mirelands Camp. Could you look for the bandits there and bring the Wall Fragment back to Calaba?',
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 27)],
     undefined,
     {
         displayName: 'Ginkgo Guild Member Volo',
@@ -6762,7 +6762,7 @@ TemporaryBattleList['Coin 1'] = new TemporaryBattle(
     'Coin 1',
     [new GymPokemon('Toxicroak', 3735210251, 23)],
     'I\'m not fond of this outcome, but at least it\'s still better than plowing fields for the Galaxy Team!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 30)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 28)],
     undefined,
     {
         displayName: 'The Bandit Coin',
@@ -6773,7 +6773,7 @@ TemporaryBattleList.Ursaluna = new TemporaryBattle(
     'Ursaluna',
     [new GymPokemon('Ursaluna', 3780182667, 26)],
     'You defeated Ursaluna!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 32)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 30)],
     undefined,
     {
         hideTrainer: true,
@@ -6787,7 +6787,7 @@ TemporaryBattleList['Irida 2'] = new TemporaryBattle(
         new GymPokemon('Glaceon', 2458279410, 30),
     ],
     'Ah, now I feel better! The world is vast...and I am small within it.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 40)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 38)],
     undefined,
     {
         displayName: 'Clan Leader Irida',
@@ -6798,7 +6798,7 @@ TemporaryBattleList.Dusclops = new TemporaryBattle(
     'Dusclops',
     [new GymPokemon('Dusclops', 3748686464, 37)],
     'You defeated Dusclops!',
-    [new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44), new RouteKillRequirement(10, GameConstants.Region.hisui, 28)])],
+    [new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 42), new RouteKillRequirement(10, GameConstants.Region.hisui, 28)])],
     undefined,
     {
         hideTrainer: true,
@@ -6810,7 +6810,7 @@ TemporaryBattleList.Clover = new TemporaryBattle(
     'Clover',
     [new GymPokemon('Abomasnow', 4491362432, 35)],
     'I don\'t get it! How\'d I lose?!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 47)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 45)],
     undefined,
     {
         displayName: 'The Bandit Clover',
@@ -6820,7 +6820,7 @@ TemporaryBattleList['Coin 2'] = new TemporaryBattle(
     'Coin 2',
     [new GymPokemon('Toxicroak', 4491603510, 34)],
     'What a blithering mooncalf I am. How could I let myself lose...',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 48)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46)],
     undefined,
     {
         displayName: 'The Bandit Coin',
@@ -6834,7 +6834,7 @@ TemporaryBattleList['Charm 1'] = new TemporaryBattle(
         new GymPokemon('Gengar', 1957847158, 35),
     ],
     'What a disgrace...',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 49)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 47)],
     undefined,
     {
         displayName: 'The Bandit Charm',
@@ -6848,7 +6848,7 @@ TemporaryBattleList.Adaman = new TemporaryBattle(
         new GymPokemon('Leafeon', 3089527669, 36),
     ],
     'You see how good they are now, yes? No more sneering at them!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 52)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 50)],
     undefined,
     {
         displayName: 'Clan Leader Adaman',
@@ -6859,7 +6859,7 @@ TemporaryBattleList['Melli 1'] = new TemporaryBattle(
     'Melli 1',
     [new GymPokemon('Skuntank', 4260272678, 40)],
     'Listen here! Neither I nor Skuntank admit defeat to you just yet-our challenge to you still stands!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 55)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 53)],
     undefined,
     {
         displayName: 'Warden Melli',
@@ -6874,7 +6874,7 @@ TemporaryBattleList['Warden Ingo'] = new TemporaryBattle(
         new GymPokemon('Gliscor', 1713245508, 42),
     ],
     'Bravo! Excellent! Your talent has brought you to the destination called Victory! Now, allow me to call Sneasler...',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 57)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 55)],
     undefined,
     {
         imageName: 'Ingo',
@@ -6888,7 +6888,7 @@ TemporaryBattleList['Melli 2'] = new TemporaryBattle(
         new GymPokemon('Skuntank', 1618816669, 44),
     ],
     'Let\'s make one thing clear: I didn\'t lose! You may have won...but there\'s a difference!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 58)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 56)],
     undefined,
     {
         displayName: 'Warden Melli',
@@ -6904,7 +6904,7 @@ TemporaryBattleList['Akari 3'] = new TemporaryBattle(
         new GymPokemon('Pikachu', 2025801161, 47),
     ],
     'There\'s something so...natural about the sight of you and your Pokémon fighting together.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 62)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 60)],
     undefined,
     {
         displayName: 'The Survey Corps\' Akari',
@@ -6919,7 +6919,7 @@ TemporaryBattleList['Warden Gaeric'] = new TemporaryBattle(
         new GymPokemon('Glalie', 3310724561, 48),
     ],
     'Outstanding! I\'m tough as an iceberg, but you smashed me through and through!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 65)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 63)],
     undefined,
     {
         imageName: 'Gaeric',
@@ -6933,7 +6933,7 @@ TemporaryBattleList['Warden Sabi'] = new TemporaryBattle(
         new GymPokemon('Rhyperior', 2443328128, 50),
     ],
     'Wow, you caught us AND you beat us. You\'ve won all our games so far! But Braviary still wants to get to know you even better. Up to the roof we go! All right, Braviary! Why not test out their strength for yourself?',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 68)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 66)],
     undefined,
     {
         imageName: 'Sabi',
@@ -6943,7 +6943,7 @@ TemporaryBattleList['Hisuian Braviary'] = new TemporaryBattle(
     'Hisuian Braviary',
     [new GymPokemon('Hisuian Braviary', 5984071771, 54)],
     'You defeated Braviary!',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 69)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 67)],
     undefined,
     {
         hideTrainer: true,

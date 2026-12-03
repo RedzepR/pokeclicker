@@ -4165,9 +4165,6 @@ class QuestLineHelper {
         const clearMai = new DefeatTemporaryBattleQuest('Warden Mai', 'Defeat Warden Mai at Fieldlands Camp.');
         hisuiNobleQuestLine.addQuest(clearMai);
 
-        const talktoMai2 = new TalkToNPCQuest(Mai2, 'Talk to Mai at Fieldlands Camp.');
-        hisuiNobleQuestLine.addQuest(talktoMai2);
-
         const clearAlphaKricketune = new DefeatTemporaryBattleQuest('Alpha Kricketune', 'Defeat Alpha Kricketune at Heights Camp.');
         hisuiNobleQuestLine.addQuest(clearAlphaKricketune);
 
@@ -4175,7 +4172,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoAdamanIrida1);
 
         const clearLian = new DefeatTemporaryBattleQuest('Warden Lian', 'Defeat Warden Lian at Grandtree Arena.');
-        hisuiNobleQuestLine.addQuest(clearLian); //20
+        hisuiNobleQuestLine.addQuest(clearLian);
 
         const SacredMindPlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Mind_Plate' }, 1);
@@ -4188,7 +4185,7 @@ class QuestLineHelper {
         };
 
         const talktoAdamanMai1 = new TalkToNPCQuest(AdamanMai1, 'Talk to Adaman & Mai at Heights Camp.').withCustomReward(SacredMindPlateReward);
-        hisuiNobleQuestLine.addQuest(talktoAdamanMai1);
+        hisuiNobleQuestLine.addQuest(talktoAdamanMai1); //20
 
         const clearIrida1 = new DefeatTemporaryBattleQuest('Irida 1', 'Defeat Clan Leader Irida at Grandtree Arena.');
         hisuiNobleQuestLine.addQuest(clearIrida1);
@@ -4210,7 +4207,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talkToKamado2);
 
         const talkToArezu = new TalkToNPCQuest(Arezu1, 'Arezu is asking for help. Hear her out.');
-        hisuiNobleQuestLine.addQuest(talkToArezu); //25
+        hisuiNobleQuestLine.addQuest(talkToArezu);
 
         const fieldlandsRoutes = Array.from(GameConstants.Environments.ObsidianFieldlands[GameConstants.Region.hisui])
             .filter((location): location is number => typeof location === 'number');
@@ -4224,7 +4221,7 @@ class QuestLineHelper {
             new DefeatGymQuest(10, 0, 'Grandtree Arena')
                 .withDescription('Defeat Noble Kleavor a total of 10 times at Grandtree Arena.')
                 .withInitialValue(0),
-        ], 'Complete enough research tasks to reach the rank of Second Star.').withInitialValue(0));
+        ], 'Complete enough research tasks to reach the rank of Second Star.').withInitialValue(0)); //25
 
         const clearAkari2 = new DefeatTemporaryBattleQuest('Akari 2', 'Defeat Akari in Jubilife Village.');
         hisuiNobleQuestLine.addQuest(clearAkari2);
@@ -4235,14 +4232,11 @@ class QuestLineHelper {
         const clearVolo2 = new DefeatTemporaryBattleQuest('Volo 2', 'Defeat Volo in Ancient Solaceon Ruins.');
         hisuiNobleQuestLine.addQuest(clearVolo2);
 
-        const talktoVolo2 = new TalkToNPCQuest(Volo2, 'Volo wants to explains the current situation.');
-        hisuiNobleQuestLine.addQuest(talktoVolo2); //30
-
         const clearCoin1 = new DefeatTemporaryBattleQuest('Coin 1', 'Defeat Coin at Mirelands Camp.');
         hisuiNobleQuestLine.addQuest(clearCoin1);
 
         const talkToCalaba2 = new TalkToNPCQuest(Calaba2, 'Give Calaba back the Wall Fragment.');
-        hisuiNobleQuestLine.addQuest(talkToCalaba2);
+        hisuiNobleQuestLine.addQuest(talkToCalaba2); //30
 
         const clearUrsaluna = new DefeatTemporaryBattleQuest('Ursaluna', 'Defeat Ursaluna at Sludge Mound.');
         hisuiNobleQuestLine.addQuest(clearUrsaluna);
@@ -4261,13 +4255,13 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoCalaba3);
 
         const talkToKamado3 = new TalkToNPCQuest(Kamado3, 'Report back to Komado about your succes in healing Ursaluna.');
-        hisuiNobleQuestLine.addQuest(talkToKamado3); //35
+        hisuiNobleQuestLine.addQuest(talkToKamado3);
 
         const arezuSearch = new DefeatPokemonsQuest(100, 0, 14, GameConstants.Region.hisui, 'Search the Crimson Mirelands for Arezu.');
         hisuiNobleQuestLine.addQuest(arezuSearch);
 
         const talktoArezuCalaba = new TalkToNPCQuest(ArezuCalaba, 'You found Arezu. Speak to her and Calaba at the Brava Arena.');
-        hisuiNobleQuestLine.addQuest(talktoArezuCalaba);
+        hisuiNobleQuestLine.addQuest(talktoArezuCalaba); //35
 
         const SacredMeadowPlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Meadow_Plate' }, 1);
@@ -4296,13 +4290,13 @@ class QuestLineHelper {
             new MineItemsQuest(25, 0),
             // Enable once wild Alpha encounters and defeat tracking are available.
             // new CustomQuest(3, 0, 'Defeat 3 Alpha Pokémon.', App.game.statistics.totalAlphaPokemonDefeated),
-        ], 'Complete enough research tasks to reach the rank of Third Star.').withInitialValue(0)); //40
+        ], 'Complete enough research tasks to reach the rank of Third Star.').withInitialValue(0));
 
         const clearIrida2 = new DefeatTemporaryBattleQuest('Irida 2', 'Defeat Clan Leader Irida at Beachside Camp.');
         hisuiNobleQuestLine.addQuest(clearIrida2);
 
         const clearVeilstoneCape = new DefeatDungeonQuest(1, 0, 'Veilstone Cape').withDescription('Search for Palina on Veilstone Cape.');
-        hisuiNobleQuestLine.addQuest(clearVeilstoneCape);
+        hisuiNobleQuestLine.addQuest(clearVeilstoneCape); //40
 
         const talkToPalina = new TalkToNPCQuest(Palina, 'Palina is accompanied by two Growlithe. Talk to her.');
         hisuiNobleQuestLine.addQuest(talkToPalina);
@@ -4311,7 +4305,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talkToIscan);
 
         const defeatDusclops = new DefeatTemporaryBattleQuest('Dusclops', 'Defeat a Dusclops to help Iscan make Basculegion Food.');
-        hisuiNobleQuestLine.addQuest(defeatDusclops); //45
+        hisuiNobleQuestLine.addQuest(defeatDusclops);
 
         const SacredSplashPlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Splash_Plate' }, 1);
@@ -4327,7 +4321,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoIscanPalina1);
 
         const clearFirespitIsland = new DefeatDungeonQuest(1, 0, 'Firespit Island').withDescription('Make your way through Firespit Island.');
-        hisuiNobleQuestLine.addQuest(clearFirespitIsland);
+        hisuiNobleQuestLine.addQuest(clearFirespitIsland); //45
 
         const clearClover = new DefeatTemporaryBattleQuest('Clover', 'Defeat Clover at Molten Arena.');
         hisuiNobleQuestLine.addQuest(clearClover);
@@ -4336,7 +4330,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(clearCoin2);
 
         const clearCharm1 = new DefeatTemporaryBattleQuest('Charm 1', 'Defeat Charm at Molten Arena.');
-        hisuiNobleQuestLine.addQuest(clearCharm1); //50
+        hisuiNobleQuestLine.addQuest(clearCharm1);
 
         const SacredFlamePlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Flame_Plate' }, 1);
@@ -4352,7 +4346,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(clearNobleArcanine);
 
         const talkToKamado5 = new TalkToNPCQuest(Kamado5, 'Report back to Komado about your succes in calming Arcanine.');
-        hisuiNobleQuestLine.addQuest(talkToKamado5);
+        hisuiNobleQuestLine.addQuest(talkToKamado5); //50
 
         const clearAdaman1 = new DefeatTemporaryBattleQuest('Adaman', 'Defeat Adaman in Jubilife Village.');
         hisuiNobleQuestLine.addQuest(clearAdaman1);
@@ -4376,13 +4370,13 @@ class QuestLineHelper {
         ], 'Complete enough research tasks to reach the rank of Fourth Star.').withInitialValue(0));
 
         const talkToIngo = new TalkToNPCQuest(Ingo, 'A weirdly dressed man is set to help you out.');
-        hisuiNobleQuestLine.addQuest(talkToIngo); //55
+        hisuiNobleQuestLine.addQuest(talkToIngo);
 
         const clearMelli1 = new DefeatTemporaryBattleQuest('Melli 1', 'Defeat Melli in Ancient Quarry.');
         hisuiNobleQuestLine.addQuest(clearMelli1);
 
         const talkToVolo3 = new TalkToNPCQuest(Volo3, 'The merchant Volo is again crossing your path. Talk to him at the Ancient Quarry.');
-        hisuiNobleQuestLine.addQuest(talkToVolo3);
+        hisuiNobleQuestLine.addQuest(talkToVolo3); //55
 
         const SacredToxicPlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Toxic_Plate' }, 1);
@@ -4411,7 +4405,7 @@ class QuestLineHelper {
         };
 
         const clearNobleElectrode = new DefeatGymQuest(1, 0, 'Moonview Arena').withDescription('Defeat the Lord of the Hollow, Electrode, at Moonview Arena.').withCustomReward(SacredZapPlateReward);
-        hisuiNobleQuestLine.addQuest(clearNobleElectrode); //60
+        hisuiNobleQuestLine.addQuest(clearNobleElectrode);
 
         const talkToKamado6 = new TalkToNPCQuest(Kamado6, 'Report back to Komado about your succes in calming Electrode.');
         hisuiNobleQuestLine.addQuest(talkToKamado6);
@@ -4426,7 +4420,7 @@ class QuestLineHelper {
             defeatHighlandsPokemon,
             new CustomQuest(3, 0, 'Defeat 3 Shiny Pokémon.', App.game.statistics.totalShinyPokemonDefeated),
             new GainMoneyQuest(5000000, 0),
-        ], 'Complete enough research tasks to reach the rank of Fifth Star.').withInitialValue(0));
+        ], 'Complete enough research tasks to reach the rank of Fifth Star.').withInitialValue(0)); //60
 
         const clearAkari3 = new DefeatTemporaryBattleQuest('Akari 3', 'Akari wishes to show you how they improved in battle.');
         hisuiNobleQuestLine.addQuest(clearAkari3);
@@ -4435,13 +4429,13 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoAdamanIrida2);
 
         const talktoGaeric = new TalkToNPCQuest(Gaeric, 'Seek out Gaeric at Avalugg\'s Legacy.');
-        hisuiNobleQuestLine.addQuest(talktoGaeric); //65
+        hisuiNobleQuestLine.addQuest(talktoGaeric);
 
         const clearWardenGaeric = new DefeatTemporaryBattleQuest('Warden Gaeric', 'Defeat Warden Gaeric in Avalugg\'s Legacy.');
         hisuiNobleQuestLine.addQuest(clearWardenGaeric);
 
         const talktoSabi = new TalkToNPCQuest(Sabi, 'Sabi is taunting you on an iceberg near Avalugg\'s Legacy.');
-        hisuiNobleQuestLine.addQuest(talktoSabi);
+        hisuiNobleQuestLine.addQuest(talktoSabi); //65
 
         const defeatRockPokemon = new CustomQuest(300, 0, 'Defeat 300 Rock-type Pokémon.', () => {
             return pokemonMap.filter(p => p.type.includes(PokemonType.Rock)).map(p => App.game.statistics.pokemonDefeated[p.id]()).reduce((a, b) => a + b, 0);
@@ -4473,7 +4467,7 @@ class QuestLineHelper {
         };
 
         const clearHisuianBraviary = new DefeatTemporaryBattleQuest('Hisuian Braviary', 'Defeat Hisuian Braviary in Ancient Snowpoint Temple.').withCustomReward(SacredSkyPlateReward);
-        hisuiNobleQuestLine.addQuest(clearHisuianBraviary); //70
+        hisuiNobleQuestLine.addQuest(clearHisuianBraviary);
 
         const SacredIciclePlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Icicle_Plate' }, 1);
@@ -4493,7 +4487,7 @@ class QuestLineHelper {
         };
 
         const talkToKamado7 = new TalkToNPCQuest(Kamado7, 'Report back to Komado about your succes in calming Avalugg...?').withCustomReward(OriginOfSinnohReward);
-        hisuiNobleQuestLine.addQuest(talkToKamado7);
+        hisuiNobleQuestLine.addQuest(talkToKamado7); //70
 
         App.game.quests.questLines().push(hisuiNobleQuestLine);
     }

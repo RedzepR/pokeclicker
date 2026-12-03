@@ -13714,7 +13714,7 @@ dungeonList['Ancient Solaceon Ruins'] = new Dungeon('Ancient Solaceon Ruins',
             });
         }),
     ],
-    2764000, 13, undefined, { requirement: new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 32) });
+    2764000, 13, undefined, { requirement: new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 30) });
 
 dungeonList['Shrouded Ruins'] = new Dungeon('Shrouded Ruins',
     ['Gastly', 'Haunter', 'Lickitung', 'Rhyhorn', 'Ralts', 'Kirlia', 'Carnivine', 'Burmy (Sand)', 'Geodude', 'Graveler'],
@@ -14120,7 +14120,7 @@ dungeonList['Avalugg\'s Legacy'] = new Dungeon('Avalugg\'s Legacy',
         new DungeonBossPokemon('Mamoswine', 277005380, 68),
         new DungeonBossPokemon('Hisuian Avalugg', 277005380, 53),
     ],
-    3478000, 48, undefined, { requirement: new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 66) });
+    3478000, 48, undefined, { requirement: new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 64) });
 
 dungeonList['Ice Column Chamber'] = new Dungeon('Ice Column Chamber',
     ['Bergmite', 'Misdreavus'],
@@ -14182,7 +14182,7 @@ dungeonList['Ancient Snowpoint Temple'] = new Dungeon('Ancient Snowpoint Temple'
         new DungeonBossPokemon('Gallade', 286706560, 70),
         new DungeonBossPokemon('Regigigas', 318244281, 70, { hide: true, requirement: new QuestLineStepCompletedRequirement('Volo\'s Dream', 9) }),
     ],
-    3621000, 52, undefined, { requirement: new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 68) });
+    3621000, 52, undefined, { requirement: new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 66) });
 
 dungeonList['Seaside Hollow'] = new Dungeon('Seaside Hollow',
     ['Octillery', 'Phione'],

@@ -2220,7 +2220,7 @@ GymList['Grandtree Arena'] = new Gym(
     BadgeEnums.Noble_Kleavor,
     128000,
     'The golden light was dispelled from Kleavor, calming it.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 22)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 21)],
     undefined, undefined, { displayName: 'Lord Kleavor', imageName: '../pokemon/900.01', hideTrainer: true }
 );
 GymList['Brava Arena'] = new Gym(
@@ -2230,7 +2230,7 @@ GymList['Brava Arena'] = new Gym(
     BadgeEnums.Noble_Lilligant,
     128000,
     'The golden light was dispelled from Lilligant, calming it.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 37)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 35)],
     undefined, undefined, { displayName: 'Lady Lilligant', imageName: '../pokemon/549.02', hideTrainer: true }
 );
 GymList['Molten Arena'] = new Gym(
@@ -2240,7 +2240,7 @@ GymList['Molten Arena'] = new Gym(
     BadgeEnums.Noble_Arcanine,
     128000,
     'The golden light was dispelled from Arcanine, calming it.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 50)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 48)],
     undefined, undefined, { displayName: 'Lord Arcanine', imageName: '../pokemon/59.02', hideTrainer: true }
 );
 GymList['Moonview Arena'] = new Gym(
@@ -2250,7 +2250,7 @@ GymList['Moonview Arena'] = new Gym(
     BadgeEnums.Noble_Electrode,
     128000,
     'The golden light was dispelled from Electrode, calming it.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 59)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 57)],
     undefined, undefined, { displayName: 'Lord Electrode', imageName: '../pokemon/101.02', hideTrainer: true }
 );
 GymList['Icepeak Arena'] = new Gym(
@@ -2260,7 +2260,7 @@ GymList['Icepeak Arena'] = new Gym(
     BadgeEnums.Noble_Avalugg,
     128000,
     'The golden light was dispelled from Avalugg, calming it.',
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 70)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 68)],
     undefined, undefined, { displayName: 'Lord Avalugg', imageName: '../pokemon/713.02', hideTrainer: true }
 );
 GymList['Prelude Beach'] = new Gym(
