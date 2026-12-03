@@ -9929,7 +9929,7 @@ const Arezu1 = new NPC('Warden Arezu', [
     'I order you to study Ursaluna in the Crimson Mirelands!',
 ], {
     image: 'assets/images/npcs/Arezu.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 24), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 26, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 24), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 27, GameConstants.AchievementOption.less)]),
 });
 
 const Calaba1 = new NPC('Warden Calaba', [
@@ -9939,7 +9939,7 @@ const Calaba1 = new NPC('Warden Calaba', [
     'I don\'t need any help from your sort. Or the Diamond Clan, for that matter. That young lady, Arezu, offered to help, but associating with the Diamond Clan... It just won\'t do. Be on your way. There is much I must do, and I\'d prefer not to be distracted any further.',
 ], {
     image: 'assets/images/npcs/Calaba.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 26), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 28, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 27), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 29, GameConstants.AchievementOption.less)]),
 });
 
 const Volo2 = new NPC('Volo', [
@@ -9949,7 +9949,7 @@ const Volo2 = new NPC('Volo', [
     'You know, I did see the remains of a campfire near the Mirelands Camp. Perhaps worth checking out?',
 ], {
     image: 'assets/images/npcs/Volo (Ginkgo).png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 28), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 30, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 29), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 31, GameConstants.AchievementOption.less)]),
 });
 
 const Calaba2 = new NPC('Warden Calaba', [
@@ -9958,7 +9958,7 @@ const Calaba2 = new NPC('Warden Calaba', [
     'Please lend me your strength, so that we may help Ursaluna. I could never bring myself to engage Pokémon in battle... But that\'s something I can rely on you for, am I right?',
 ], {
     image: 'assets/images/npcs/Calaba.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 30), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 32, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 31), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 33, GameConstants.AchievementOption.less)]),
 });
 
 const Calaba3 = new NPC('Warden Calaba', [
@@ -9969,7 +9969,7 @@ const Calaba3 = new NPC('Warden Calaba', [
     '<i>Ursaluna opened his heart and learned well the sound of your playing!</i>',
 ], {
     image: 'assets/images/npcs/Calaba.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 32), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 34, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 33), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 35, GameConstants.AchievementOption.less)]),
 });
 
 const Kamado3 = new NPC('Commander Kamado', [
@@ -9979,7 +9979,7 @@ const Kamado3 = new NPC('Commander Kamado', [
     'If you are strong enough that Ursaluna deemed you worthy, then you should be ready to quell Lilligant\'s frenzy as well. You must quell any Pokémon that could cause harm to the people of Hisui. Always remember: we came here to make a new home where we could live without war or strife.',
 ], {
     image: 'assets/images/npcs/Kamado.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 33), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 35, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 34), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 36, GameConstants.AchievementOption.less)]),
 });
 
 const ArezuCalaba = new NPC('Arezu & Calaba', [
@@ -9989,7 +9989,7 @@ const ArezuCalaba = new NPC('Arezu & Calaba', [
     'Don\'t you worry, Arezu. <player> will calm Lilligant, and that will be that. Things should settle down. Head to Brava Arena, <player>. That\'s where Lilligant\'s seat lies.',
 ], {
     image: 'assets/images/npcs/Calaba.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 35), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 36, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 36), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 37, GameConstants.AchievementOption.less)]),
 });
 
 const Kamado4 = new NPC('Commander Kamado', [
@@ -9999,7 +9999,7 @@ const Kamado4 = new NPC('Commander Kamado', [
     'Now, we\'ve had reports of people seeing strange, shadowy figures on the island the lord used to call his home. It seems some of their members were attacked by a ghost while out gathering materials around Firespit Island. Irida will meet you in the Cobalt Coastlands.',
 ], {
     image: 'assets/images/npcs/Kamado.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 37), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 39, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 38), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 41, GameConstants.AchievementOption.less)]),
 });
 
 const Palina = new NPC('Palina', [
@@ -10009,7 +10009,7 @@ const Palina = new NPC('Palina', [
     'A survey of Firespit Island? I see... There are rumors the place is haunted by strange shadows these days. You should speak to Iscan, a warden of the Diamond Clan. He should be able to help you.',
 ], {
     image: 'assets/images/npcs/Palina.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 40), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 42, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 42), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44, GameConstants.AchievementOption.less)]),
 });
 
 const Iscan = new NPC('Warden Iscan', [
@@ -10019,7 +10019,7 @@ const Iscan = new NPC('Warden Iscan', [
     'Well, the Pokémon I need has only one eye and can be found wandering around Deadwood Haunt...',
 ], {
     image: 'assets/images/npcs/Iscan.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 41), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 43, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 43), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 45, GameConstants.AchievementOption.less)]),
 });
 
 const IscanPalina1 = new NPC('Iscan & Palina', [
@@ -10029,7 +10029,7 @@ const IscanPalina1 = new NPC('Iscan & Palina', [
     '<i>Basculegion opened his heart and learned well the sound of your playing!</i>',
     'Now you can ride Basculegion across Tranquility Cove and head to Firespit Island.',
 ], {
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 43), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 45, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 45), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 47, GameConstants.AchievementOption.less)]),
 });
 
 const Kamado5 = new NPC('Commander Kamado', [
@@ -10038,14 +10038,14 @@ const Kamado5 = new NPC('Commander Kamado', [
     'I have your next orders. You must go to the Coronet Highlands to quell another frenzied noble — Electrode, Lord of the Hollow. But first, to demonstrate what you\'re capable of, Battle Adaman from the Diamond Clan.',
 ], {
     image: 'assets/images/npcs/Kamado.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 49), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 51, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 51), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 53, GameConstants.AchievementOption.less)]),
 });
 
 const Ingo = new NPC('Warden Ingo', [
     'I am the warden Ingo. I understand you\'ll need a hand from Sneasler in order to meet Electrode. Whether she\'ll see fit to help you, however, we can only find out by making the journey. Now, let\'s have a safe journey to Mount Coronet! All aboard!',
 ], {
     image: 'assets/images/npcs/Ingo.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 51), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 53, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 54), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 56, GameConstants.AchievementOption.less)]),
 });
 
 const Volo3 = new NPC('Volo', [
@@ -10054,7 +10054,7 @@ const Volo3 = new NPC('Volo', [
     'But then that begs the question: Why has the space-time rift reopened, when it closed once so long ago? Oh, I am a mere admirer of ruins and little more! If something needs investigating, then I would entrust that task to <player>! Until next time, then!',
 ], {
     image: 'assets/images/npcs/Volo (Ginkgo).png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 53), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 55, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 56), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 58, GameConstants.AchievementOption.less)]),
 });
 
 const Kamado6 = new NPC('Commander Kamado', [
@@ -10063,7 +10063,7 @@ const Kamado6 = new NPC('Commander Kamado', [
     'Your mission is to quell Avalugg, the final lord! And perhaps in doing so, we may trigger some change in the space-time rift as well! Meet Adaman and Irida in the cold reaches of the Alabaster Icelands. Until then.',
 ], {
     image: 'assets/images/npcs/Kamado.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 57), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 58, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 60), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 61, GameConstants.AchievementOption.less)]),
 });
 
 const AdamanIrida2 = new NPC('Adaman & Irida', [
@@ -10073,7 +10073,7 @@ const AdamanIrida2 = new NPC('Adaman & Irida', [
     '<i>Which is? You\'re talking about that Gaeric fellow, right? Where do we find him?</i>',
     'At Avalugg\'s Legacy, obviously! Where else but a great mass of ice could I have meant when I said we\'d be headed somewhere even colder?',
 ], {
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 59), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 61, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 63), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 65, GameConstants.AchievementOption.less)]),
 });
 
 const Gaeric = new NPC('Warden Gaeric', [
@@ -10082,7 +10082,7 @@ const Gaeric = new NPC('Warden Gaeric', [
     'My musculature is as hard and unyielding as ice! Think you can break through?!',
 ], {
     image: 'assets/images/npcs/Gaeric.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 60), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 62, GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 64), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 66, GameConstants.AchievementOption.less)]),
 });
 
 const Sabi = new NPC('Warden Sabi', [
@@ -10091,7 +10091,7 @@ const Sabi = new NPC('Warden Sabi', [
     'Snowpoint Temple! I\'ve opened the front door for you. Be warned! Those who cannot solve the temple\'s puzzles won\'t get very far within.',
 ], {
     image: 'assets/images/npcs/Sabi.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 62), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 64, GameConstants.AchievementOption.less), new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Avalugg\'s Legacy'))]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 66), new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 68, GameConstants.AchievementOption.less), new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Avalugg\'s Legacy'))]),
 });
 
 const Kamado7 = new NPC('Commander Kamado', [
@@ -10101,7 +10101,7 @@ const Kamado7 = new NPC('Commander Kamado', [
     'Consider yourself banished from this village until you can explain why these calamities keep befalling our good people... No—until you\'ve restored our world to its rightful state and proven your innocence beyond doubt!',
 ], {
     image: 'assets/images/npcs/Kamado.png',
-    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 67), new QuestLineCompletedRequirement('The Frenzied Nobles of Hisui', GameConstants.AchievementOption.less)]),
+    requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 71), new QuestLineCompletedRequirement('The Frenzied Nobles of Hisui', GameConstants.AchievementOption.less)]),
 });
 
 const Lian = new NPC('Warden Lian', [
@@ -10481,7 +10481,7 @@ TownList['Mirelands Camp'] = new Town(
     GameConstants.HisuiSubRegions.Hisui,
     [TemporaryBattleList['Coin 1']],
     {
-        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 26)],
+        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 27)],
     }
 );
 TownList['Bogbound Camp'] = new Town(
@@ -10528,7 +10528,7 @@ TownList['Beachside Camp'] = new Town(
     GameConstants.HisuiSubRegions.Hisui,
     [TemporaryBattleList['Irida 2']],
     {
-        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 38)],
+        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 40)],
         npcs: [ArceusLaventonShaymin],
     }
 );
@@ -10548,7 +10548,7 @@ TownList['Iscan\'s Cabin'] = new Town(
     GameConstants.HisuiSubRegions.Hisui,
     [],
     {
-        requirements: [new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 41), new RouteKillRequirement(10, GameConstants.Region.hisui, 25)])],
+        requirements: [new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 43), new RouteKillRequirement(10, GameConstants.Region.hisui, 25)])],
         npcs: [Iscan, Irida],
     }
 );
@@ -10568,7 +10568,7 @@ TownList['Highlands Camp'] = new Town(
     GameConstants.HisuiSubRegions.Hisui,
     [],
     {
-        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 52)],
+        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 55)],
         npcs: [Laventon4],
     }
 );
@@ -10606,7 +10606,7 @@ TownList['Snowfields Camp'] = new Town(
     GameConstants.HisuiSubRegions.Hisui,
     [],
     {
-        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 59)],
+        requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 63)],
         npcs: [AdamanIrida2],
     }
 );
@@ -10801,7 +10801,7 @@ TownList['Ancient Snowpoint Temple'] = new DungeonTown(
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
     [new MultiRequirement([
-        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 63),
+        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 67),
         new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Avalugg\'s Legacy')),
     ])],
     [TemporaryBattleList['Warden Sabi'], TemporaryBattleList['Hisuian Braviary']],
@@ -10814,7 +10814,7 @@ TownList['Seaside Hollow'] = new DungeonTown(
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
     [
-        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44),
+        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46),
         new ObtainedPokemonRequirement('Overqwil'),
     ]
 );

@@ -3880,7 +3880,7 @@ Routes.add(new RegionRoute(
         water: ['Hisuian Qwilfish'],
         headbutt: ['Combee', 'Graveler'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46)],
 ));
 
 //Crimson Mirelands
@@ -3890,7 +3890,7 @@ Routes.add(new RegionRoute(
         land: ['Pikachu', 'Paras', 'Parasect', 'Psyduck', 'Gastly', 'Haunter', 'Pichu', 'Kricketot', 'Kricketune', 'Budew', 'Raichu', 'Carnivine'],
         headbutt: ['Burmy (Sand)', 'Wormadam (Sand)', 'Pachirisu', 'Geodude', 'Graveler'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 26)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 27)],
 ));
 Routes.add(new RegionRoute(
     'Scarlet Bog', Region.hisui, 14,
@@ -3946,7 +3946,7 @@ Routes.add(new RegionRoute(
         land: ['Zubat', 'Golbat', 'Paras', 'Parasect', 'Rhyhorn', 'Carnivine'],
         headbutt: ['Burmy (Sand)', 'Geodude', 'Graveler', 'Bonsly'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 35)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 36)],
 ));
 Routes.add(new RegionRoute(
     'Cloudpool Ridge', Region.hisui, 20,
@@ -3964,7 +3964,7 @@ Routes.add(new RegionRoute(
         water: ['Barboach', 'Whiscash'],
         headbutt: ['Burmy (Sand)', 'Pachirisu'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 33)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 34)],
 ));
 //Basculegion
 Routes.add(new RegionRoute(
@@ -3973,7 +3973,7 @@ Routes.add(new RegionRoute(
         land: ['Psyduck', 'Golduck', 'Gastly', 'Haunter', 'Croagunk', 'Toxicroak', 'Petilil', 'Goomy', 'Torterra', 'Hisuian Sliggoo', 'Carnivine'],
         headbutt: ['Burmy (Sand)', 'Pachirisu', 'Geodude', 'Graveler'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46)],
 ));
 
 //Cobalt Coastlands
@@ -3983,7 +3983,7 @@ Routes.add(new RegionRoute(
         land: ['Tangela', 'Eevee', 'Murkrow', 'Glameow', 'Purugly', 'Starly', 'Staravia', 'Mothim', 'Drifloon', 'Drifblim'],
         headbutt: ['Burmy (Trash)', 'Wormadam (Trash)', 'Geodude', 'Graveler'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 39)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 41)],
 ));
 Routes.add(new RegionRoute(
     'Ginkgo Landing', Region.hisui, 24,
@@ -4080,7 +4080,7 @@ Routes.add(new RegionRoute(
         water: ['Remoraid', 'Hisuian Qwilfish', 'Mantine', 'Mantyke', 'Basculin (White-Striped)'],
         headbutt: ['Burmy (Trash)', 'Wormadam (Trash)', 'Geodude', 'Graveler'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46)],
 ));
 Routes.add(new RegionRoute(
     'Lunker\'s Lair', Region.hisui, 35,
@@ -4089,7 +4089,7 @@ Routes.add(new RegionRoute(
         headbutt: ['Burmy (Trash)', 'Wormadam (Trash)'],
     }),
     [new MultiRequirement([
-        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44),
+        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46),
         new OneFromManyRequirement([
             new RouteKillRequirement(10, Region.hisui, 29),
             new RouteKillRequirement(10, Region.hisui, 30),
@@ -4105,7 +4105,7 @@ Routes.add(new RegionRoute(
         headbutt: ['Burmy (Trash)', 'Wormadam (Trash)'],
     }),
     [new MultiRequirement([
-        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44),
+        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46),
 
         new RouteKillRequirement(10, Region.hisui, 33),
 
@@ -4119,7 +4119,7 @@ Routes.add(new RegionRoute(
         headbutt: ['Burmy (Trash)', 'Wormadam (Trash)', 'Graveler'],
     }),
     [new MultiRequirement([
-        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 44),
+        new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 46),
         new RouteKillRequirement(10, Region.hisui, 27),
 
     ])],
@@ -4132,7 +4132,7 @@ Routes.add(new RegionRoute(
         land: ['Zubat', 'Golbat', 'Paras', 'Parasect', 'Luxio', 'Luxray', 'Yanma', 'Yanmega'],
         headbutt: ['Burmy (Sand)', 'Wormadam (Sand)', 'Graveler'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 52)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 55)],
 ));
 Routes.add(new RegionRoute(
     'Wayward Wood', Region.hisui, 39,
@@ -4218,7 +4218,7 @@ Routes.add(new RegionRoute(
         land: ['Aipom', 'Snorunt', 'Bergmite'],
         headbutt: ['Burmy (Trash)', 'Wormadam (Trash)'],
     }),
-    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 60)],
+    [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 64)],
 ));
 Routes.add(new RegionRoute(
     'Bonechill Wastes', Region.hisui, 48,

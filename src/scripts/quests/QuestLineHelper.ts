@@ -4115,7 +4115,7 @@ class QuestLineHelper {
         const hisuiNobleQuestLine = new QuestLine('The Frenzied Nobles of Hisui', 'Calm the frenzied Noble Pokémon of Hisui, the ancient past of the Sinnoh region.');
 
         const talktoLaventon1 = new TalkToNPCQuest(Laventon1, 'Speak to Professor Laventon at Prelude Beach.');
-        hisuiNobleQuestLine.addQuest(talktoLaventon1);//0
+        hisuiNobleQuestLine.addQuest(talktoLaventon1); //0
 
         const talktoArcPhone = new TalkToNPCQuest(ArcPhone, 'Pick up the Arc Phone at Prelude Beach.');
         hisuiNobleQuestLine.addQuest(talktoArcPhone);
@@ -4130,7 +4130,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoCyllene1);
 
         const talktoCyllene2 = new TalkToNPCQuest(Cyllene2, 'Talk to Cyllene in Galaxy Hall.');
-        hisuiNobleQuestLine.addQuest(talktoCyllene2);//5
+        hisuiNobleQuestLine.addQuest(talktoCyllene2); //5
 
         const talktoVolo1 = new TalkToNPCQuest(Volo1, 'There is someone at the village gate. Talk to Volo.');
         hisuiNobleQuestLine.addQuest(talktoVolo1);
@@ -4145,7 +4145,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(captureThree);
 
         const talktoCyllene3 = new TalkToNPCQuest(Cyllene3, 'Report back to Cyllene in Galaxy Hall.');
-        hisuiNobleQuestLine.addQuest(talktoCyllene3);//10
+        hisuiNobleQuestLine.addQuest(talktoCyllene3); //10
 
         const talktoKamado1 = new TalkToNPCQuest(Kamado1, 'Report to Commander Kamado in Galaxy Hall.');
         hisuiNobleQuestLine.addQuest(talktoKamado1);
@@ -4160,7 +4160,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoAkari3);
 
         const talktoMai1 = new TalkToNPCQuest(Mai1, 'Talk to Mai at Fieldlands Camp.');
-        hisuiNobleQuestLine.addQuest(talktoMai1);//15
+        hisuiNobleQuestLine.addQuest(talktoMai1); //15
 
         const clearMai = new DefeatTemporaryBattleQuest('Warden Mai', 'Defeat Warden Mai at Fieldlands Camp.');
         hisuiNobleQuestLine.addQuest(clearMai);
@@ -4210,7 +4210,21 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talkToKamado2);
 
         const talkToArezu = new TalkToNPCQuest(Arezu1, 'Arezu is asking for help. Hear her out.');
-        hisuiNobleQuestLine.addQuest(talkToArezu);//25
+        hisuiNobleQuestLine.addQuest(talkToArezu); //25
+
+        const fieldlandsRoutes = Array.from(GameConstants.Environments.ObsidianFieldlands[GameConstants.Region.hisui])
+            .filter((location): location is number => typeof location === 'number');
+        const defeatFieldlandsPokemon = new CustomQuest(2500, 0, 'Defeat a total of 2,500 Pokémon on routes in the Obsidian Fieldlands.', () => {
+            const routeKills = App.game.statistics.routeKills[GameConstants.Region.hisui];
+            return fieldlandsRoutes.reduce((total, route) => total + routeKills[route](), 0);
+        }).withInitialValue(0);
+        hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
+            defeatFieldlandsPokemon,
+            new CapturePokemonsQuest(1000, 0),
+            new DefeatGymQuest(50, 0, 'Grandtree Arena')
+                .withDescription('Defeat Noble Kleavor a total of 50 times at Grandtree Arena.')
+                .withInitialValue(0),
+        ], 'Complete enough research tasks to reach the rank of Second Star.').withInitialValue(0));
 
         const clearAkari2 = new DefeatTemporaryBattleQuest('Akari 2', 'Defeat Akari in Jubilife Village.');
         hisuiNobleQuestLine.addQuest(clearAkari2);
@@ -4222,10 +4236,10 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(clearVolo2);
 
         const talktoVolo2 = new TalkToNPCQuest(Volo2, 'Volo wants to explains the current situation.');
-        hisuiNobleQuestLine.addQuest(talktoVolo2);
+        hisuiNobleQuestLine.addQuest(talktoVolo2); //30
 
         const clearCoin1 = new DefeatTemporaryBattleQuest('Coin 1', 'Defeat Coin at Mirelands Camp.');
-        hisuiNobleQuestLine.addQuest(clearCoin1);//30
+        hisuiNobleQuestLine.addQuest(clearCoin1);
 
         const talkToCalaba2 = new TalkToNPCQuest(Calaba2, 'Give Calaba back the Wall Fragment.');
         hisuiNobleQuestLine.addQuest(talkToCalaba2);
@@ -4247,10 +4261,10 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoCalaba3);
 
         const talkToKamado3 = new TalkToNPCQuest(Kamado3, 'Report back to Komado about your succes in healing Ursaluna.');
-        hisuiNobleQuestLine.addQuest(talkToKamado3);
+        hisuiNobleQuestLine.addQuest(talkToKamado3); //35
 
         const arezuSearch = new DefeatPokemonsQuest(100, 0, 14, GameConstants.Region.hisui, 'Search the Crimson Mirelands for Arezu.');
-        hisuiNobleQuestLine.addQuest(arezuSearch);//35
+        hisuiNobleQuestLine.addQuest(arezuSearch);
 
         const talktoArezuCalaba = new TalkToNPCQuest(ArezuCalaba, 'You found Arezu. Speak to her and Calaba at the Brava Arena.');
         hisuiNobleQuestLine.addQuest(talktoArezuCalaba);
@@ -4271,11 +4285,24 @@ class QuestLineHelper {
         const talkToKamado4 = new TalkToNPCQuest(Kamado4, 'Report back to Komado about your succes in calming Lilligant.');
         hisuiNobleQuestLine.addQuest(talkToKamado4);
 
+        const mirelandsRoutes = Array.from(GameConstants.Environments.CrimsonMirelands[GameConstants.Region.hisui])
+            .filter((location): location is number => typeof location === 'number');
+        const defeatMirelandsPokemon = new CustomQuest(5000, 0, 'Defeat a total of 5,000 Pokémon on routes in the Crimson Mirelands.', () => {
+            const routeKills = App.game.statistics.routeKills[GameConstants.Region.hisui];
+            return mirelandsRoutes.reduce((total, route) => total + routeKills[route](), 0);
+        }).withInitialValue(0);
+        hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
+            defeatMirelandsPokemon,
+            new MineLayersQuest(25, 0),
+            // Enable once wild Alpha encounters and defeat tracking are available.
+            // new CustomQuest(3, 0, 'Defeat 3 Alpha Pokémon.', App.game.statistics.totalAlphaPokemonDefeated),
+        ], 'Complete enough research tasks to reach the rank of Third Star.').withInitialValue(0)); //40
+
         const clearIrida2 = new DefeatTemporaryBattleQuest('Irida 2', 'Defeat Clan Leader Irida at Beachside Camp.');
         hisuiNobleQuestLine.addQuest(clearIrida2);
 
         const clearVeilstoneCape = new DefeatDungeonQuest(1, 0, 'Veilstone Cape').withDescription('Search for Palina on Veilstone Cape.');
-        hisuiNobleQuestLine.addQuest(clearVeilstoneCape); //40
+        hisuiNobleQuestLine.addQuest(clearVeilstoneCape);
 
         const talkToPalina = new TalkToNPCQuest(Palina, 'Palina is accompanied by two Growlithe. Talk to her.');
         hisuiNobleQuestLine.addQuest(talkToPalina);
@@ -4284,7 +4311,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talkToIscan);
 
         const defeatDusclops = new DefeatTemporaryBattleQuest('Dusclops', 'Defeat a Dusclops to help Iscan make Basculegion Food.');
-        hisuiNobleQuestLine.addQuest(defeatDusclops);
+        hisuiNobleQuestLine.addQuest(defeatDusclops); //45
 
         const SacredSplashPlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Splash_Plate' }, 1);
@@ -4300,7 +4327,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(talktoIscanPalina1);
 
         const clearFirespitIsland = new DefeatDungeonQuest(1, 0, 'Firespit Island').withDescription('Make your way through Firespit Island.');
-        hisuiNobleQuestLine.addQuest(clearFirespitIsland); //45
+        hisuiNobleQuestLine.addQuest(clearFirespitIsland);
 
         const clearClover = new DefeatTemporaryBattleQuest('Clover', 'Defeat Clover at Molten Arena.');
         hisuiNobleQuestLine.addQuest(clearClover);
@@ -4309,7 +4336,7 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(clearCoin2);
 
         const clearCharm1 = new DefeatTemporaryBattleQuest('Charm 1', 'Defeat Charm at Molten Arena.');
-        hisuiNobleQuestLine.addQuest(clearCharm1);
+        hisuiNobleQuestLine.addQuest(clearCharm1); //50
 
         const SacredFlamePlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Flame_Plate' }, 1);
@@ -4325,13 +4352,31 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(clearNobleArcanine);
 
         const talkToKamado5 = new TalkToNPCQuest(Kamado5, 'Report back to Komado about your succes in calming Arcanine.');
-        hisuiNobleQuestLine.addQuest(talkToKamado5); //50
+        hisuiNobleQuestLine.addQuest(talkToKamado5);
 
         const clearAdaman1 = new DefeatTemporaryBattleQuest('Adaman', 'Defeat Adaman in Jubilife Village.');
         hisuiNobleQuestLine.addQuest(clearAdaman1);
 
+        const coastlandsLocations = GameConstants.Environments.CobaltCoastlands[GameConstants.Region.hisui];
+        const coastlandsRoutes = Array.from(coastlandsLocations)
+            .filter((location): location is number => typeof location === 'number');
+        const coastlandsDungeons = GameConstants.HisuiDungeons
+            .filter(dungeon => coastlandsLocations.has(dungeon))
+            .map(dungeon => GameConstants.getDungeonIndex(dungeon));
+        const defeatCoastlandsPokemon = new CustomQuest(7500, 0, 'Defeat a total of 7,500 Pokémon on routes in the Cobalt Coastlands.', () => {
+            const routeKills = App.game.statistics.routeKills[GameConstants.Region.hisui];
+            return coastlandsRoutes.reduce((total, route) => total + routeKills[route](), 0);
+        }).withInitialValue(0);
+        const clearCoastlandsDungeons = new CustomQuest(100, 0, 'Clear dungeons in the Cobalt Coastlands a total of 100 times.', () =>
+            coastlandsDungeons.reduce((total, dungeon) => total + App.game.statistics.dungeonsCleared[dungeon](), 0)).withInitialValue(0);
+        hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
+            defeatCoastlandsPokemon,
+            new GainGemsQuest(35000, 0, PokemonType.Water),
+            clearCoastlandsDungeons,
+        ], 'Complete enough research tasks to reach the rank of Fourth Star.').withInitialValue(0));
+
         const talkToIngo = new TalkToNPCQuest(Ingo, 'A weirdly dressed man is set to help you out.');
-        hisuiNobleQuestLine.addQuest(talkToIngo);
+        hisuiNobleQuestLine.addQuest(talkToIngo); //55
 
         const clearMelli1 = new DefeatTemporaryBattleQuest('Melli 1', 'Defeat Melli in Ancient Quarry.');
         hisuiNobleQuestLine.addQuest(clearMelli1);
@@ -4350,7 +4395,7 @@ class QuestLineHelper {
         };
 
         const clearWardenIngo = new DefeatTemporaryBattleQuest('Warden Ingo', 'Defeat Warden Ingo at Clamberclaw Cliffs.').withCustomReward(SacredToxicPlateReward);
-        hisuiNobleQuestLine.addQuest(clearWardenIngo);//55
+        hisuiNobleQuestLine.addQuest(clearWardenIngo);
 
         const clearMelli2 = new DefeatTemporaryBattleQuest('Melli 2', 'Defeat Melli in Moonview Arena.');
         hisuiNobleQuestLine.addQuest(clearMelli2);
@@ -4366,19 +4411,31 @@ class QuestLineHelper {
         };
 
         const clearNobleElectrode = new DefeatGymQuest(1, 0, 'Moonview Arena').withDescription('Defeat the Lord of the Hollow, Electrode, at Moonview Arena.').withCustomReward(SacredZapPlateReward);
-        hisuiNobleQuestLine.addQuest(clearNobleElectrode);
+        hisuiNobleQuestLine.addQuest(clearNobleElectrode); //60
 
         const talkToKamado6 = new TalkToNPCQuest(Kamado6, 'Report back to Komado about your succes in calming Electrode.');
         hisuiNobleQuestLine.addQuest(talkToKamado6);
+
+        const highlandsRoutes = Array.from(GameConstants.Environments.CoronetHighlands[GameConstants.Region.hisui])
+            .filter((location): location is number => typeof location === 'number');
+        const defeatHighlandsPokemon = new CustomQuest(10000, 0, 'Defeat a total of 10,000 Pokémon on routes in the Coronet Highlands.', () => {
+            const routeKills = App.game.statistics.routeKills[GameConstants.Region.hisui];
+            return highlandsRoutes.reduce((total, route) => total + routeKills[route](), 0);
+        }).withInitialValue(0);
+        hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
+            defeatHighlandsPokemon,
+            new CustomQuest(5, 0, 'Defeat 5 Shiny Pokémon.', App.game.statistics.totalShinyPokemonDefeated),
+            new GainMoneyQuest(5000000, 0),
+        ], 'Complete enough research tasks to reach the rank of Fifth Star.').withInitialValue(0));
 
         const clearAkari3 = new DefeatTemporaryBattleQuest('Akari 3', 'Akari wishes to show you how they improved in battle.');
         hisuiNobleQuestLine.addQuest(clearAkari3);
 
         const talktoAdamanIrida2 = new TalkToNPCQuest(AdamanIrida2, 'Adaman and Irida greet you at the Snowfields Camp.');
-        hisuiNobleQuestLine.addQuest(talktoAdamanIrida2);//60
+        hisuiNobleQuestLine.addQuest(talktoAdamanIrida2);
 
         const talktoGaeric = new TalkToNPCQuest(Gaeric, 'Seek out Gaeric at Avalugg\'s Legacy.');
-        hisuiNobleQuestLine.addQuest(talktoGaeric);
+        hisuiNobleQuestLine.addQuest(talktoGaeric); //65
 
         const clearWardenGaeric = new DefeatTemporaryBattleQuest('Warden Gaeric', 'Defeat Warden Gaeric in Avalugg\'s Legacy.');
         hisuiNobleQuestLine.addQuest(clearWardenGaeric);
@@ -4403,7 +4460,7 @@ class QuestLineHelper {
 
 
         const clearWardenSabi = new DefeatTemporaryBattleQuest('Warden Sabi', 'Defeat Warden Sabi in Ancient Snowpoint Temple.');
-        hisuiNobleQuestLine.addQuest(clearWardenSabi);//65
+        hisuiNobleQuestLine.addQuest(clearWardenSabi);
 
         const SacredSkyPlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Sky_Plate' }, 1);
@@ -4416,7 +4473,7 @@ class QuestLineHelper {
         };
 
         const clearHisuianBraviary = new DefeatTemporaryBattleQuest('Hisuian Braviary', 'Defeat Hisuian Braviary in Ancient Snowpoint Temple.').withCustomReward(SacredSkyPlateReward);
-        hisuiNobleQuestLine.addQuest(clearHisuianBraviary);
+        hisuiNobleQuestLine.addQuest(clearHisuianBraviary); //70
 
         const SacredIciclePlateReward = () => {
             BagHandler.gainItem({ type: ItemType.item, id: 'Sacred_Icicle_Plate' }, 1);
