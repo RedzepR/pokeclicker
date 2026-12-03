@@ -450,13 +450,10 @@ class Breeding implements Feature {
         return new Egg(type, this.getSteps(dataPokemon.eggCycles), pokemonId);
     }
 
-    public getHatchableItemEggPools(eggItem: GameConstants.EggItemType): PokemonNameType[][] {
-        return this.hatchList[eggItem].slice(0, player.highestRegion() + 1).filter(pool => pool.length);
-    }
-
     private createItemEgg(eggItem: GameConstants.EggItemType): Egg {
         const hatchIndex = eggItem === GameConstants.EggItemType.Mystery_egg ? Rand.fromEnum(GameConstants.EggItemType) : eggItem;
-        const hatchable = this.getHatchableItemEggPools(hatchIndex);
+        const hatchList = this.hatchList[hatchIndex] as PokemonNameType[][];
+        const hatchable = hatchList.slice(0, player.highestRegion() + 1).filter(list => list.length);
 
         // highest region has 1/ratio chance, next highest has 1/(ratio ^ 2), etc.
         // Leftover is given to Kanto, making Kanto and Johto equal chance
@@ -555,7 +552,7 @@ class Breeding implements Feature {
             return CaughtStatus.NotCaught;
         }
 
-        const hatchable = this.getHatchableItemEggPools(type).flat();
+        const hatchable = hatchList.slice(0, player.highestRegion() + 1).flat();
 
         return hatchable.reduce((status: CaughtStatus, pname: PokemonNameType) => {
             return Math.min(status, PartyController.getCaughtStatusByName(pname));
