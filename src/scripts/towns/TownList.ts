@@ -10362,36 +10362,66 @@ const PlayAzureFlute = new NPC('Play the Azure Flute',
         requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 15), new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 16, GameConstants.AchievementOption.less)]),
     });
 
+const Tsumugi = new NPC('Tsumugi', [
+    'I counted the gate guards twice this morning. The second time, I counted three Bidoof as well.',
+    'They were inspecting the timber. Very thorough work, judging by the tooth marks.',
+], { image: 'assets/images/npcs/Ace Trainer (female).png' });
+
+const MirelandsMiner = new NPC('Diamond Clan Miner', [
+    'Found a Peat Block underground once. I nearly put it back until I saw how keen Ursaring was to get its paws on it.',
+    'Try using one on Ursaring at night or dawn.',
+], { image: 'assets/images/npcs/Worker (male).png' });
+
+const CoastlandsFisher = new NPC('Coastlands Fisher', [
+    'Watch for the white stripe on Basculin in Tranquility Cove. Those are the ones that grow into Basculegion at level 45.',
+    'I still haven\'t figured out how to fit one in a fishing net.',
+], { image: 'assets/images/npcs/Fisherman.png' });
+
+const CelesticaExplorer = new NPC('Ruins Explorer', [
+    'Keep an eye on the chests in Celestica Ruins. One of mine popped open and a Hisuian Voltorb came bouncing out.',
+    'If you\'re looking to catch one, give the treasure chests a look as you go.',
+], { image: 'assets/images/npcs/Hiker (Gen 8).png' });
+
+const Senki = new NPC('Senki', [
+    'I brought my Spheal back from Bolderoll Ravine and promised myself we\'d stick to level ground.',
+    'I\'ve spent the entire afternoon trying to find level ground at Summit Camp.',
+], { image: 'assets/images/npcs/Hiker.png' });
+
+const SnowfieldsScout = new NPC('Icelands Scout', [
+    'Take a Razor Claw to a Hisuian Sneasel during the day or at dusk and you\'ll get Sneasler.',
+    'After dark, I\'d put the claw away and make sure I could still feel my fingers.',
+], { image: 'assets/images/npcs/Worker (ice).png' });
+
 const NobleKleavorGift = new GiftNPC('Warden Lian', [
     'After fighting you so many times, it looks like Lord Kleavor has taken an interest in you.',
     'Will you take it with you?',
 ], () => {
     App.game.party.gainPokemonByName('Noble Kleavor');
-}, 'assets/images/pokemon/900.01.png', { saveKey: 'kleavorgift', image: 'assets/images/npcs/Lian.png', requirement: new ClearGymRequirement(1/*000*/, GameConstants.getGymIndex('Grandtree Arena')) });
+}, 'assets/images/pokemon/900.01.png', { saveKey: 'kleavorgift', image: 'assets/images/npcs/Lian.png', requirement: new ClearGymRequirement(1000, GameConstants.getGymIndex('Grandtree Arena')) });
 const NobleLilligantGift = new GiftNPC('Warden Arezu', [
     'After fighting you so many times, it looks like Lady Lilligant has taken an interest in you.',
     'Will you take it with you?',
 ], () => {
     App.game.party.gainPokemonByName('Noble Lilligant');
-}, 'assets/images/pokemon/549.02.png', { saveKey: 'lilligantgift', image: 'assets/images/npcs/Arezu.png', requirement: new ClearGymRequirement(1/*000*/, GameConstants.getGymIndex('Brava Arena')) });
+}, 'assets/images/pokemon/549.02.png', { saveKey: 'lilligantgift', image: 'assets/images/npcs/Arezu.png', requirement: new ClearGymRequirement(1000, GameConstants.getGymIndex('Brava Arena')) });
 const NobleArcanineGift = new GiftNPC('Warden Palina', [
     'After fighting you so many times, it looks like Lord Arcanine has taken an interest in you.',
     'Will you take it with you?',
 ], () => {
     App.game.party.gainPokemonByName('Noble Arcanine');
-}, 'assets/images/pokemon/59.02.png', { saveKey: 'arcaninegift', image: 'assets/images/npcs/Palina.png', requirement: new ClearGymRequirement(1/*000*/, GameConstants.getGymIndex('Molten Arena')) });
+}, 'assets/images/pokemon/59.02.png', { saveKey: 'arcaninegift', image: 'assets/images/npcs/Palina.png', requirement: new ClearGymRequirement(1000, GameConstants.getGymIndex('Molten Arena')) });
 const NobleElectrodeGift = new GiftNPC('Warden Melli', [
     'After fighting you so many times, it looks like Lord Electrode has taken an interest in you.',
     'Will you take it with you?',
 ], () => {
     App.game.party.gainPokemonByName('Noble Electrode');
-}, 'assets/images/pokemon/101.02.png', { saveKey: 'electrodegift', image: 'assets/images/npcs/Melli.png', requirement: new ClearGymRequirement(1/*000*/, GameConstants.getGymIndex('Moonview Arena')) });
+}, 'assets/images/pokemon/101.02.png', { saveKey: 'electrodegift', image: 'assets/images/npcs/Melli.png', requirement: new ClearGymRequirement(1000, GameConstants.getGymIndex('Moonview Arena')) });
 const NobleAvaluggGift = new GiftNPC('Warden Gaeric', [
     'After fighting you so many times, it looks like Lord Avalugg has taken an interest in you.',
     'Will you take it with you?',
 ], () => {
     App.game.party.gainPokemonByName('Noble Avalugg');
-}, 'assets/images/pokemon/713.02.png', { saveKey: 'avalugggift', image: 'assets/images/npcs/Gaeric.png', requirement: new ClearGymRequirement(1/*000*/, GameConstants.getGymIndex('Icepeak Arena')) });
+}, 'assets/images/pokemon/713.02.png', { saveKey: 'avalugggift', image: 'assets/images/npcs/Gaeric.png', requirement: new ClearGymRequirement(1000, GameConstants.getGymIndex('Icepeak Arena')) });
 
 //Hisui Towns
 TownList['Prelude Beach'] = new Town(
@@ -10411,7 +10441,7 @@ TownList['Jubilife Village'] = new Town(
     [JubilifeVillageShop, new ShardTraderShop(GameConstants.ShardTraderLocations['Jubilife Village']), TemporaryBattleList['Volo 1'], TemporaryBattleList['Akari 1'], TemporaryBattleList['Akari 2'], TemporaryBattleList.Adaman, TemporaryBattleList['Akari 3']],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 2)],
-        npcs: [Laventon3, Cyllene1, Volo1, Akari2, Akari3, Ingo, Akari4, ArceusLaventonGiratina, ArceusVessa],
+        npcs: [Laventon3, Cyllene1, Volo1, Akari2, Akari3, Ingo, Akari4, ArceusLaventonGiratina, ArceusVessa, Tsumugi],
     }
 );
 TownList['Galaxy Hall'] = new Town(
@@ -10461,6 +10491,7 @@ TownList['Mirelands Camp'] = new Town(
     [TemporaryBattleList['Coin 1']],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 26)],
+        npcs: [MirelandsMiner],
     }
 );
 TownList['Bogbound Camp'] = new Town(
@@ -10518,7 +10549,7 @@ TownList['Coastlands Camp'] = new Town(
     [],
     {
         requirements: [new RouteKillRequirement(10, GameConstants.Region.hisui, 28)],
-        npcs: [IscanPalina1],
+        npcs: [IscanPalina1, CoastlandsFisher],
     }
 );
 TownList['Iscan\'s Cabin'] = new Town(
@@ -10558,6 +10589,7 @@ TownList['Mountain Camp'] = new Town(
     [],
     {
         requirements: [new RouteKillRequirement(10, GameConstants.Region.hisui, 41)],
+        npcs: [CelesticaExplorer],
     }
 );
 TownList['Summit Camp'] = new Town(
@@ -10567,6 +10599,7 @@ TownList['Summit Camp'] = new Town(
     [],
     {
         requirements: [new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Sacred Plaza'))],
+        npcs: [Senki],
     }
 );
 TownList['Moonview Arena'] = new Town(
@@ -10586,7 +10619,7 @@ TownList['Snowfields Camp'] = new Town(
     [],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 61)],
-        npcs: [AdamanIrida2],
+        npcs: [AdamanIrida2, SnowfieldsScout],
     }
 );
 TownList['Icepeak Camp'] = new Town(
