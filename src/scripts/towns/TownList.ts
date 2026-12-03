@@ -10343,8 +10343,7 @@ const ArceusLaventonShaymin = new NPC('Laventon',
 const ArceusMedi = new NPC('Medi',
     [
         'The Pokémon - It gave me a flower and then set off walking. It’s called a Gracidea flower.',
-        'I have long searched for those exact flowers but it seems like they\'re no way to be found in Hisui.',
-        'It came to me in a dream that in the distant future Hisui would be known as another name and in that new region Gracideas could be obtained where the Heart is at Home.',
+        'I brought a Gracidea with me. If you need one to search for that Pokémon, I can sell you one here for 200,000 Farm Points.',
     ], {
         image: 'assets/images/npcs/Medi.png',
         requirement: new MultiRequirement([new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 7), new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 8, GameConstants.AchievementOption.less)]),
@@ -10665,7 +10664,7 @@ TownList['Floaro Gardens'] = new DungeonTown(
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
     [new MultiRequirement([new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 11), new RouteKillRequirement(10, GameConstants.Region.hisui, 1)])],
-    undefined,
+    [new GenericTraderShop('MediGracidea', 'Medi\'s Shop')],
     {
         npcs: [ArceusMedi],
     }
@@ -10868,7 +10867,7 @@ TownList['Eternal Battle Reverie'] = new DungeonTown(
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
     [new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 16)],
-    [TemporaryBattleList.Arceus, new GenericTraderShop('UnlockArceusPower', 'Unlock Arceus\' Power')]
+    [TemporaryBattleList.Arceus, new GenericTraderShop('UnlockArceusPower', 'Unlock Arceus\' Power', false, [new TemporaryBattleRequirement('Arceus')])]
 );
 
 //Paldea Shops

@@ -4,7 +4,7 @@ import BerryType from '../enums/BerryType';
 import Item from '../items/Item';
 import { ItemList } from '../items/ItemList';
 import GameHelper from '../GameHelper';
-import { Currency, Region, MAX_AVAILABLE_REGION } from '../GameConstants';
+import { AchievementOption, Currency, Region, MAX_AVAILABLE_REGION } from '../GameConstants';
 import Requirement from '../requirements/Requirement';
 import ObtainedPokemonRequirement from '../requirements/ObtainedPokemonRequirement';
 import MaxRegionRequirement from '../requirements/MaxRegionRequirement';
@@ -12,6 +12,8 @@ import SeededRand from '../utilities/SeededRand';
 import DealHelper from './DealHelper';
 import { PokemonRestrictedAttackBonusHeldItem, TypeRestrictedAttackBonusHeldItem } from '../items/HeldItem';
 import CustomRequirement from '../requirements/CustomRequirement';
+import MultiRequirement from '../requirements/MultiRequirement';
+import QuestLineStepCompletedRequirement from '../requirements/QuestLineStepCompletedRequirement';
 
 export type GenericTraderShopIdentifier =
     'PirateFence' |
@@ -24,6 +26,7 @@ export type GenericTraderShopIdentifier =
     'FossilAmbretteFossilLab' |
     'FossilMasterGalarRoute6' |
     'ScentTrader' |
+    'MediGracidea' |
     'UnlockArceusPower';
 
 /* eslint-disable @typescript-eslint/no-shadow */
@@ -458,6 +461,19 @@ export default class GenericDeal {
             }),
         ]);
 
+
+        const mediGracideaRequirement = new MultiRequirement([
+            new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 7),
+            new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 8, AchievementOption.less),
+        ]);
+        GenericDeal.list.MediGracidea = ko.observableArray([
+            new GenericDeal({
+                costs: [{ type: DealCostOrProfitType.Amount, currency: new Amount(200000, Currency.farmPoint), amount: 1 }],
+                profits: [{ type: DealCostOrProfitType.Item, item: ItemList.Gracidea, amount: 1 }],
+                tradeRequirement: mediGracideaRequirement,
+                visibleRequirement: mediGracideaRequirement,
+            }),
+        ]);
 
         GenericDeal.list.UnlockArceusPower = ko.observableArray([
             new GenericDeal({

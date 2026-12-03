@@ -4221,8 +4221,8 @@ class QuestLineHelper {
         hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
             defeatFieldlandsPokemon,
             new CapturePokemonsQuest(1000, 0),
-            new DefeatGymQuest(50, 0, 'Grandtree Arena')
-                .withDescription('Defeat Noble Kleavor a total of 50 times at Grandtree Arena.')
+            new DefeatGymQuest(10, 0, 'Grandtree Arena')
+                .withDescription('Defeat Noble Kleavor a total of 10 times at Grandtree Arena.')
                 .withInitialValue(0),
         ], 'Complete enough research tasks to reach the rank of Second Star.').withInitialValue(0));
 
@@ -4293,7 +4293,7 @@ class QuestLineHelper {
         }).withInitialValue(0);
         hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
             defeatMirelandsPokemon,
-            new MineLayersQuest(25, 0),
+            new MineItemsQuest(25, 0),
             // Enable once wild Alpha encounters and defeat tracking are available.
             // new CustomQuest(3, 0, 'Defeat 3 Alpha Pokémon.', App.game.statistics.totalAlphaPokemonDefeated),
         ], 'Complete enough research tasks to reach the rank of Third Star.').withInitialValue(0)); //40
@@ -4367,7 +4367,7 @@ class QuestLineHelper {
             const routeKills = App.game.statistics.routeKills[GameConstants.Region.hisui];
             return coastlandsRoutes.reduce((total, route) => total + routeKills[route](), 0);
         }).withInitialValue(0);
-        const clearCoastlandsDungeons = new CustomQuest(100, 0, 'Clear dungeons in the Cobalt Coastlands a total of 100 times.', () =>
+        const clearCoastlandsDungeons = new CustomQuest(20, 0, 'Clear dungeons in the Cobalt Coastlands a total of 20 times.', () =>
             coastlandsDungeons.reduce((total, dungeon) => total + App.game.statistics.dungeonsCleared[dungeon](), 0)).withInitialValue(0);
         hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
             defeatCoastlandsPokemon,
@@ -4424,7 +4424,7 @@ class QuestLineHelper {
         }).withInitialValue(0);
         hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
             defeatHighlandsPokemon,
-            new CustomQuest(5, 0, 'Defeat 5 Shiny Pokémon.', App.game.statistics.totalShinyPokemonDefeated),
+            new CustomQuest(3, 0, 'Defeat 3 Shiny Pokémon.', App.game.statistics.totalShinyPokemonDefeated),
             new GainMoneyQuest(5000000, 0),
         ], 'Complete enough research tasks to reach the rank of Fifth Star.').withInitialValue(0));
 
@@ -4443,13 +4443,13 @@ class QuestLineHelper {
         const talktoSabi = new TalkToNPCQuest(Sabi, 'Sabi is taunting you on an iceberg near Avalugg\'s Legacy.');
         hisuiNobleQuestLine.addQuest(talktoSabi);
 
-        const defeatRockPokemon = new CustomQuest(2500, 0, 'Defeat 2500 Rock-type Pokémon.', () => {
+        const defeatRockPokemon = new CustomQuest(300, 0, 'Defeat 300 Rock-type Pokémon.', () => {
             return pokemonMap.filter(p => p.type.includes(PokemonType.Rock)).map(p => App.game.statistics.pokemonDefeated[p.id]()).reduce((a, b) => a + b, 0);
         });
-        const defeatSteelPokemon = new CustomQuest(2500, 0, 'Defeat 2000 Steel-type Pokémon.', () => {
+        const defeatSteelPokemon = new CustomQuest(240, 0, 'Defeat 240 Steel-type Pokémon.', () => {
             return pokemonMap.filter(p => p.type.includes(PokemonType.Steel)).map(p => App.game.statistics.pokemonDefeated[p.id]()).reduce((a, b) => a + b, 0);
         });
-        const defeatIcePokemon = new CustomQuest(2500, 0, 'Defeat 2500 Ice-type Pokémon.', () => {
+        const defeatIcePokemon = new CustomQuest(300, 0, 'Defeat 300 Ice-type Pokémon.', () => {
             return pokemonMap.filter(p => p.type.includes(PokemonType.Ice)).map(p => App.game.statistics.pokemonDefeated[p.id]()).reduce((a, b) => a + b, 0);
         });
         hisuiNobleQuestLine.addQuest(new MultipleQuestsQuest([
@@ -4640,7 +4640,7 @@ class QuestLineHelper {
         const talktoAdaman = new TalkToNPCQuest(Adaman, 'Adaman and Sabi found a secret room in the Ancient Snowpoint Temple. Find out if you can help them open it.');
         hisuiVoloQuestLine.addQuest(talktoAdaman);
 
-        const clearAncientSnowpointTemple = new DefeatDungeonQuest(3, 0, 'Ancient Snowpoint Temple').withDescription('Get deeper into the Ancient Snowpoint Temple to solve the mystery.');
+        const clearAncientSnowpointTemple = new DefeatDungeonQuest(1, 0, 'Ancient Snowpoint Temple').withDescription('Get deeper into the Ancient Snowpoint Temple to solve the mystery.');
         hisuiVoloQuestLine.addQuest(clearAncientSnowpointTemple);
 
         const SacredBlankPlateReward = () => {
@@ -4761,7 +4761,7 @@ class QuestLineHelper {
     }
 
     public static createHisuiArceusQuestLine() {
-        const hisuiArceusQuestLine = new QuestLine('Arceus: The Deified Pokémon', 'Discover the truth of the Pokémon deity, Arceus.', new GymBadgeRequirement(BadgeEnums.Azure), GameConstants.BulletinBoards.Hisui);
+        const hisuiArceusQuestLine = new QuestLine('Arceus: The Deified Pokémon', 'Discover the truth of the Pokémon deity, Arceus.', new QuestLineCompletedRequirement('Volo\'s Dream'), GameConstants.BulletinBoards.Hisui);
 
 
         const investigateAzureFlute = new TalkToNPCQuest(azureFlute, 'Your Celestica Flute has transformed into the Azure Flute. Investigate it at the Temple of Sinnoh.');
@@ -4788,7 +4788,7 @@ class QuestLineHelper {
         const talkToLaventonShaymin = new TalkToNPCQuest(ArceusLaventonShaymin, 'Report back to Professor Laventon to share what you\'ve learned. He waits for you at Beachside Camp.');
         hisuiArceusQuestLine.addQuest(talkToLaventonShaymin);
 
-        const obtainGracidea = new CustomQuest(1, 0, 'Obtain 1 Gracidea. Ask Medi at the Floaro Gardens where to obtain them.', () => player.itemList.Gracidea());
+        const obtainGracidea = new CustomQuest(1, 0, 'Obtain a Gracidea. Medi sells them at Floaro Gardens.', () => player.itemList.Gracidea()).withInitialValue(0);
         hisuiArceusQuestLine.addQuest(obtainGracidea);
 
         const searchForFlowerfield = new DefeatDungeonQuest(3, 0, 'Floaro Gardens').withDescription('Search the Floaro Gardens for the Flower Field Medi told you about.');
@@ -4810,7 +4810,7 @@ class QuestLineHelper {
         hisuiArceusQuestLine.addQuest(talktoVessa);
 
         const wispID = PokemonHelper.getPokemonByName('Spiritomb (Wisp)').id;
-        const collectWisp = new CustomQuest(108, 0, 'Defeat 108 Wisps in the Shrouded Ruins.', () => App.game.statistics.pokemonEncountered[wispID]());
+        const collectWisp = new CustomQuest(107, 0, 'Find 107 Wisps in the Shrouded Ruins.', () => App.game.statistics.pokemonEncountered[wispID]());
         hisuiArceusQuestLine.addQuest(collectWisp);//15
 
         const playAzureFLute = new TalkToNPCQuest(PlayAzureFlute, 'Now that you\'ve seen everything in Hisui play the Azure Flute at the Temple of Sinnoh.');

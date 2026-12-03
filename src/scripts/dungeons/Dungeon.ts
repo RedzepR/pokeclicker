@@ -13743,7 +13743,7 @@ dungeonList['Shrouded Ruins'] = new Dungeon('Shrouded Ruins',
     42929668,
     [
         new DungeonBossPokemon('Lickilicky', 214648340, 52),
-        new DungeonBossPokemon('Spiritomb', 344387435, 60, { hide: true, requirement: new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 17) }),
+        new DungeonBossPokemon('Spiritomb', 344387435, 60, { hide: true, requirement: new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 15) }),
     ],
     2880000, 20);
 

@@ -6985,7 +6985,7 @@ TemporaryBattleList['Charm 2'] = new TemporaryBattle(
         new GymPokemon('Rhydon', 4250363951, 61),
         new GymPokemon('Gengar', 3245664742, 62),
     ],
-    'Well, you are rather formidable...',
+    'You defeated Charm and recovered the Origin Ore!',
     [new QuestLineStepCompletedRequirement('The Origin of Sinnoh', 10)],
     undefined,
     {
@@ -7019,7 +7019,7 @@ TemporaryBattleList['Palkia (Origin)'] = new TemporaryBattle(
 TemporaryBattleList['Alpha Vespiquen'] = new TemporaryBattle(
     'Alpha Vespiquen',
     [new GymPokemon('Vespiquen', 7258443021, 65)],
-    'Vespiquen left it\'s guarded Rock Plate!',
+    'Vespiquen left behind the Sacred Stone Plate it was guarding!',
     [new QuestLineStepCompletedRequirement('Volo\'s Dream', 0)],
     undefined,
     {
@@ -7206,7 +7206,7 @@ TemporaryBattleList.Arceus = new TemporaryBattle(
         new GymPokemon('Arceus (Steel)', 2459798022, 100),
         new GymPokemon('Arceus (Dragon)', 2459798022, 100),
     ],
-    'Arceus granted you a part of its self, and the Legend Plate!',//That text needs changed, not sure what to, though,
+    'Arceus bestowed the Legend Plate upon you. You can now unlock more of its forms at the Eternal Battle Reverie!',
     [new QuestLineStepCompletedRequirement('Arceus: The Deified Pokémon', 16)],
     undefined,
     {
