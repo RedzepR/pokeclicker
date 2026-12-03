@@ -9754,7 +9754,58 @@ const JubilifeVillageShop = new Shop([
     ItemList.Pokeball,
     ItemList.Greatball,
     ItemList.Ultraball,
+    ItemList.Mystery_egg,
     ItemList.Black_augurite,
+]);
+const FieldlandsCampShop = new Shop([
+    ItemList.Pokeball,
+    ItemList.Greatball,
+    // ItemList.Agile_Scroll,
+]);
+const MirelandsCampShop = new Shop([
+    ItemList.Pokeball,
+    ItemList.Greatball,
+    ItemList.Fighting_egg,
+    ItemList.Peat_block,
+]);
+const DiamondSettlementShop = new Shop([
+    ItemList.Pokeball,
+    ItemList.Greatball,
+    ItemList.Grass_egg,
+    ItemList.Leaf_stone,
+    ItemList.Sun_stone,
+]);
+const CoastlandsCampShop = new Shop([
+    ItemList.Greatball,
+    ItemList.Ultraball,
+    ItemList.Water_egg,
+    ItemList.Water_stone,
+    // ItemList.Strong_Scroll,
+]);
+const MoltenArenaShop = new Shop([
+    ItemList.Greatball,
+    ItemList.Ultraball,
+    ItemList.Fire_egg,
+    ItemList.Fire_stone,
+]);
+const HighlandsCampShop = new Shop([
+    ItemList.Greatball,
+    ItemList.Ultraball,
+    ItemList.Electric_egg,
+    ItemList.Thunder_stone,
+    ItemList.Metal_coat,
+]);
+const SnowfieldsCampShop = new Shop([
+    ItemList.Greatball,
+    ItemList.Ultraball,
+    ItemList.SmallRestore,
+]);
+const PearlSettlementShop = new Shop([
+    ItemList.Greatball,
+    ItemList.Ultraball,
+    ItemList.Dawn_stone,
+    ItemList.Ice_stone,
+    ItemList.Razor_claw,
 ]);
 
 // Hisui NPCs
@@ -10497,7 +10548,7 @@ TownList['Fieldlands Camp'] = new Town(
     'Fieldlands Camp',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [TemporaryBattleList['Warden Mai']],
+    [FieldlandsCampShop, TemporaryBattleList['Warden Mai']],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 7)],
         npcs: [Akari1, Mai1, FieldlandsScout],
@@ -10527,7 +10578,7 @@ TownList['Mirelands Camp'] = new Town(
     'Mirelands Camp',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [TemporaryBattleList['Coin 1']],
+    [MirelandsCampShop, TemporaryBattleList['Coin 1']],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 26)],
         npcs: [MirelandsMiner],
@@ -10557,7 +10608,7 @@ TownList['Diamond Settlement'] = new Town(
     'Diamond Settlement',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [],
+    [DiamondSettlementShop],
     {
         requirements: [new RouteKillRequirement(10, GameConstants.Region.hisui, 13)],
         npcs: [DiamondGardener],
@@ -10587,7 +10638,7 @@ TownList['Coastlands Camp'] = new Town(
     'Coastlands Camp',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [],
+    [CoastlandsCampShop],
     {
         requirements: [new RouteKillRequirement(10, GameConstants.Region.hisui, 28)],
         npcs: [IscanPalina1, CoastlandsFisher],
@@ -10607,7 +10658,7 @@ TownList['Molten Arena'] = new Town(
     'Molten Arena',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [TemporaryBattleList.Clover, TemporaryBattleList['Coin 2'], TemporaryBattleList['Charm 1']],
+    [MoltenArenaShop, TemporaryBattleList.Clover, TemporaryBattleList['Coin 2'], TemporaryBattleList['Charm 1']],
     {
         requirements: [new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Firespit Island'))],
         npcs: [NobleArcanineGift],
@@ -10617,7 +10668,7 @@ TownList['Highlands Camp'] = new Town(
     'Highlands Camp',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [],
+    [HighlandsCampShop],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 53)],
         npcs: [Laventon4, HighlandsSurveyor],
@@ -10657,7 +10708,7 @@ TownList['Snowfields Camp'] = new Town(
     'Snowfields Camp',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [],
+    [SnowfieldsCampShop],
     {
         requirements: [new QuestLineStepCompletedRequirement('The Frenzied Nobles of Hisui', 61)],
         npcs: [AdamanIrida2, SnowfieldsScout],
@@ -10677,7 +10728,7 @@ TownList['Pearl Settlement'] = new Town(
     'Pearl Settlement',
     GameConstants.Region.hisui,
     GameConstants.HisuiSubRegions.Hisui,
-    [],
+    [PearlSettlementShop],
     {
         requirements: [new ClearDungeonRequirement(1, GameConstants.getDungeonIndex('Avalugg\'s Legacy'))],
         npcs: [ArceusIrida, PearlSettlementWatcher],
